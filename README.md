@@ -40,6 +40,7 @@ Frontend & admin
 * [havener](https://github.com/homeport/havener) - Swiss army knife for Kubernetes tasks
 * [k1s](https://github.com/weibeld/k1s) - The world's simplest Kubernetes dashboard
 * [Kubedev](https://github.com/relferreira/kubedev) - A simpler and more powerful Kubernetes Dashboard.
+* [KubeStellar Console](https://github.com/kubestellar/console) - Open source AI-powered multi-cluster Kubernetes dashboard for hybrid edge and cloud environments. Real-time observability, 20+ CNCF integrations (Argo, Kyverno, Prometheus, Grafana, Istio, Flux, Falco, OPA/Gatekeeper), AI-guided cluster operations. CNCF Sandbox project (Apache 2.0).
 * [Lens](https://github.com/lensapp/lens)
 * [Octant](https://github.com/vmware-tanzu/octant)
 * [Pixie](https://github.com/pixie-labs/pixie)
